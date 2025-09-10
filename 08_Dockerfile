@@ -1,0 +1,6 @@
+
+# Minimal Python app container
+FROM python:3.12-slim
+WORKDIR /app
+COPY 01_web_scraper.py ./
+CMD ["python", "01_web_scraper.py", "https://example.org"]
